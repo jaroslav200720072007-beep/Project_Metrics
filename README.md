@@ -22,12 +22,10 @@
 **Аркуш `marketing`**: `cohort_quarter`, `channel`, `Sum of spend_usd`, `Sum of impressions`, `Sum of clicks`, `Initial Purchases`.
 Період: 2016 Q1 – 2018 Q2, п'ять каналів: `web`, `social`, `email`, `store`, `other`.
 
-![Таблиця marketing](images/01_marketing_table.png)
 
 **Аркуш `data`**: `cust_id`, `order_date`, `net_sales`, `source`, `campaign_id`, `activity_quarter`, `init_purchase`, `cohort`.
 241 160 клієнтів, 710 008 замовлень, виручка $103,7 млн, маркетингові витрати $22,3 млн.
 
-![Таблиця data](images/02_orders_table.png)
 
 Обидві таблиці узгоджені: кількість клієнтів у кожній когорті та каналі збігається з `Initial Purchases` в аркуші `marketing`. Без цього порівняння LTV і CPA було б некоректним.
 
